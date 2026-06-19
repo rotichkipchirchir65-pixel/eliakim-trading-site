@@ -1,0 +1,6 @@
+{
+  "name": "Derivative Trading Platform",
+  "description": "A derivative trading and analytics platform for simulated options contracts and forex leverage trading, featuring option chain evaluation, Greek analytics, strategy payoff curves, and real-time interactive charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
